@@ -19,19 +19,19 @@ set -x
 
 #list s3 buckets
 echo "print list of s3 buckets"
-aws s3 ls > resourceTracker
+aws s3 ls 
 
 #list EC2 Instances
 echo "print list of ec2 instances"
-aws ec2 describe-instances | jq '.Reservations[].Instances[].InstanceId' > resourceTracker
+aws ec2 describe-instances | jq '.Reservations[].Instances[].InstanceId' 
 
 #list Lambda
 echo "print list of lambda functions"
-aws lambda list-functions > resourceTracker
+aws lambda list-functions 
 
 #list IAM users
 echo "print list of IAM users"
-aws iam list-users > resourceTracker
+aws iam list-users 
 
 
 
